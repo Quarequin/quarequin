@@ -1,5 +1,5 @@
 
-<center><pre style="background-color:#0000;" align=center>."""""""""""""""""""""""""".&#10;| ."". |  | ."". |"". |""" |&#10;| | .' |  | |""| |_.' |""  |&#10;|  " \  ""' '  ' '  ' '""" |&#10;|"""' '""""""""""""". """""|&#10;| |". |"" ."". |  | ' |. | |&#10;| |.' |"  | .' |  | | | \| |&#10;| ' ' '""  " \  ""' | '  ' |&#10; """""""""""' '"""""  """"" </pre></center>
+<center><pre style="background-color:#0000;" align="center">."""""""""""""""""""""""""".&#10;| ."". |  | ."". |"". |""" |&#10;| | .' |  | |""| |_.' |""  |&#10;|  " \  ""' '  ' '  ' '""" |&#10;|"""' '""""""""""""". """""|&#10;| |". |"" ."". |  | ' |. | |&#10;| |.' |"  | .' |  | | | \| |&#10;| ' ' '""  " \  ""' | '  ' |&#10; """""""""""' '"""""  """"" </pre></center>
 <hr>
 <center><h1 align=center>QUAREQUIN</h1></center>
 <center><p align=center>hello smile please. :))</p></center>
@@ -39,4 +39,4 @@
 </details>
 
 <hr>
-<center><pre style="background-color:#0000;" align=center>      mm mm      &#10;      MM MM      &#10;      qM ""      &#10; MMMM .'V'.dMMMM &#10; mmmmmp'.'q mmmm &#10; """"' '"b. """" &#10;      MM MM      &#10;      MM MM      </pre></center>
+<center><pre style="background-color:#0000;" align="center">      mm mm      &#10;      MM MM      &#10;      qM ""      &#10; MMMM .'V'.dMMMM &#10; mmmmmp'.'q mmmm &#10; """"' '"b. """" &#10;      MM MM      &#10;      MM MM      </pre></center>
