@@ -6,8 +6,21 @@
 <center><p align=center>Currents Name <b>QUAREQUIN</b></p></center>
 <hr>
 <p></p>
+<details><summary>Legacy name</summary>
+		<ol>
+			<li>God Naphat</li>
+			<li>Naphat MNN Super NaphatService BG</li>
+			<li>Naphat MNN Ultra NaphatService BG</li>
+			<li>Naphat MNN Extra NaphatService BG</li>
+			<li>SenaMena</li>
+			<li><s>Phatzy</s> <br> (aready used by <b>otheruser</b>)</li>
+			<li>Naphatism</li>
+			<li><s>Nimbus</s> <br> (aready used by <b>otheruser</b>)</li>
+		</ol>
+</details>
+
 <details> <summary>Formerly</summary>
-<ol>
+		<ol start="9">
 			<li>Phatistic</li>
 			<li>Phatism</li>
 			<li>Phathism</li>
@@ -24,17 +37,6 @@
 			<li>Quanefine</li>
 			<li>Quanerlfo</li>
 			<li><b>Quarequin</b></li>
-	</ol>
-</details>
-
-<details><summary>Legacy name</summary>
-<ol>
-			<li>Naphat MNN Ultra NaphatService BG</li>
-			<li>Naphat MNN Extra NaphatService BG</li>
-			<li>SenaMena</li>
-			<li><del>Phatzy</del> <br> (aready used by <b>otheruser</b>)</li>
-			<li>Naphatism</li>
-			<li><del>Nimbus</del> <br> (aready used by <b>otheruser</b>)</li>
 		</ol>
 </details>
 
