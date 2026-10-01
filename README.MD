@@ -6,7 +6,8 @@
 <center><p align=center>Currents Name <b>QUAREQUIN</b></p></center>
 <hr>
 <p></p>
-<details><summary>Legacy name</summary>
+<details><summary><h2>Aliases</h2></summary>
+<h3>Legacy Formerly</h3>
 		<ol>
 			<li>God Naphat</li>
 			<li>Naphat MNN Super NaphatService BG</li>
@@ -17,9 +18,7 @@
 			<li>Naphatism</li>
 			<li><s>Nimbus</s> <br> (aready used by <b>otheruser</b>)</li>
 		</ol>
-</details>
-
-<details> <summary>Formerly</summary>
+<h3>Formerly</h3>
 		<ol start="9">
 			<li>Phatistic</li>
 			<li>Phatism</li>
