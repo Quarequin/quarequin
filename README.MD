@@ -7,7 +7,7 @@
 <hr>
 <p></p>
 <details><summary><h2>Aliases</h2></summary>
-<h3>Legacy Formerly</h3>
+	<h3>Legacy Formerly</h3>
 		<ol>
 			<li>God Naphat</li>
 			<li>Naphat MNN Super NaphatService BG</li>
@@ -18,7 +18,7 @@
 			<li>Naphatism</li>
 			<li><s>Nimbus</s> <br> (aready used by <b>otheruser</b>)</li>
 		</ol>
-<h3>Formerly</h3>
+	<h3>Formerly</h3>
 		<ol start="9">
 			<li>Phatistic</li>
 			<li>Phatism</li>
@@ -36,6 +36,16 @@
 			<li>Quanefine</li>
 			<li>Quanerlfo</li>
 			<li><b>Quarequin</b></li>
+		</ol>
+	<h3>Current and Alternate</h3>
+		<ol start="0">
+			<li><b>Quarequin</b></li>
+			<li>Kwarekwin</li>
+			<li>Kwarecwin</li>
+			<li>Cwarecwin</li>
+			<li>Kvarekvin</li>
+			<li>Kvarecvin</li>
+			<li>Cvarecvin</li>
 		</ol>
 </details>
 
