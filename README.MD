@@ -40,7 +40,7 @@
 			<li>Quanerlfo</li>
 			<li><b>Quarequin</b></li>
 		</ol>
-	<details>
+	</details>
 	<details><summary>Current and Alternate</summary>
 		<h3>Current and Alternate</h3>
 		<ol start="0">
@@ -52,7 +52,7 @@
 			<li>Kvarecvin</li>
 			<li>Cvarecvin</li>
 		</ol>
-	<details>
+	</details>
 </details>
 
 <hr>
