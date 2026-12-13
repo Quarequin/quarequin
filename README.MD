@@ -2,12 +2,13 @@
 <center><pre style="background-color:#0000;" align="center">."""""""""""""""""""""""""".&#10;| ."". |  | ."". |"". |""" |&#10;| | .' |  | |""| |_.' |""  |&#10;|  " \  ""' '  ' '  ' '""" |&#10;|"""' '""""""""""""". """""|&#10;| |". |"" ."". |  | ' |. | |&#10;| |.' |"  | .' |  | | | \| |&#10;| ' ' '""  " \  ""' | '  ' |&#10; """""""""""' '"""""  """"" </pre></center>
 <hr>
 <center><h1 align=center>QUAREQUIN</h1></center>
-<center><p align=center>hello smile please. :))</p></center>
+<center><h2 align=center>hello smile please. :))</h2></center>
 <center><p align=center>Currents Name <b>QUAREQUIN</b></p></center>
 <hr>
 <p></p>
-<details><summary><h2>Aliases</h2></summary>
-	<h3>Legacy Formerly</h3>
+<details><summary>Aliases</summary>
+	<details><summary>Legacy Formerly</summary>
+		<h3>Legacy Formerly</h3>
 		<ol>
 			<li>God Naphat</li>
 			<li>Naphat MNN Super NaphatService BG</li>
@@ -18,7 +19,9 @@
 			<li>Naphatism</li>
 			<li><s>Nimbus</s> <br> (aready used by <b>otheruser</b>)</li>
 		</ol>
-	<h3>Formerly</h3>
+	</details>
+	<details><summary>Formerly</summary>
+		<h3>Formerly</h3>
 		<ol start="9">
 			<li>Phatistic</li>
 			<li>Phatism</li>
@@ -37,7 +40,9 @@
 			<li>Quanerlfo</li>
 			<li><b>Quarequin</b></li>
 		</ol>
-	<h3>Current and Alternate</h3>
+	<details>
+	<details><summary>Current and Alternate</summary>
+		<h3>Current and Alternate</h3>
 		<ol start="0">
 			<li><b>Quarequin</b></li>
 			<li>Kwarekwin</li>
@@ -47,6 +52,7 @@
 			<li>Kvarecvin</li>
 			<li>Cvarecvin</li>
 		</ol>
+	<details>
 </details>
 
 <hr>
